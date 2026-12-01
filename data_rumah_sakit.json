@@ -1,0 +1,23 @@
+{
+  "terakhir_rm": 1,
+  "pasien": [
+    {
+      "no_rm": "RM-001",
+      "nama": "Vivi",
+      "umur": 25,
+      "jk": "Perempuan",
+      "poli": "Anak",
+      "penjamin": "Umum",
+      "status": "Menunggu",
+      "status_bayar": "Lunas",
+      "obat": [],
+      "biaya_poli": 60000,
+      "biaya_obat": 0,
+      "ditanggung_bpjs": 0,
+      "total_biaya": 60000,
+      "dibayar": 60000,
+      "kembalian": 0,
+      "tanggal": "24-11-2026 14:03"
+    }
+  ]
+}
