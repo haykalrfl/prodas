@@ -1,0 +1,70 @@
+{
+  "terakhir_rm": 4,
+  "pasien": [
+    {
+      "no_rm": "RM-002",
+      "nama": "Desvita",
+      "umur": 20,
+      "jk": "Perempuan",
+      "poli": "Umum",
+      "penjamin": "Umum",
+      "status": "Selesai",
+      "status_bayar": "Lunas",
+      "obat": [
+        {
+          "nama": "Vitamin C",
+          "harga": 7000,
+          "qty": 4
+        },
+        {
+          "nama": "Paracetamol",
+          "harga": 5000,
+          "qty": 2
+        }
+      ],
+      "biaya_poli": 50000,
+      "biaya_obat": 38000,
+      "ditanggung_bpjs": 0,
+      "total_biaya": 88000,
+      "dibayar": 90000,
+      "kembalian": 2000,
+      "tanggal": "13-12-2026 13:47"
+    },
+    {
+      "no_rm": "RM-003",
+      "nama": "Rafli",
+      "umur": 21,
+      "jk": "Laki-laki",
+      "poli": "Gigi",
+      "penjamin": "Umum",
+      "status": "Selesai",
+      "status_bayar": "Belum Bayar",
+      "obat": [],
+      "biaya_poli": 75000,
+      "biaya_obat": 0,
+      "ditanggung_bpjs": 0,
+      "total_biaya": 75000,
+      "dibayar": 0,
+      "kembalian": 0,
+      "tanggal": "13-12-2026 13:47"
+    },
+    {
+      "no_rm": "RM-004",
+      "nama": "haykal",
+      "umur": 150,
+      "jk": "Perempuan",
+      "poli": "Umum",
+      "penjamin": "Umum",
+      "status": "Menunggu",
+      "status_bayar": "Belum Bayar",
+      "obat": [],
+      "biaya_poli": 50000,
+      "biaya_obat": 0,
+      "ditanggung_bpjs": 0,
+      "total_biaya": 50000,
+      "dibayar": 0,
+      "kembalian": 0,
+      "tanggal": "13-12-2026 17:34"
+    }
+  ]
+}
