@@ -21,7 +21,6 @@ import json
 import os
 from datetime import datetime
 
-
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FILE_DATA = os.path.join(BASE_DIR, "data_rumah_sakit.json")
 
@@ -48,7 +47,6 @@ terakhir_rm = 0
 
 # =========================================
 # FUNGSI BANTU
-
 # =========================================
 
 def rupiah(nilai):
@@ -122,7 +120,6 @@ def normalisasi_rm(teks):
     if not teks.startswith("rm-"):
         teks = "rm-" + teks
     return teks
-
 
 # =========================================
 # FUNGSI DATA (SIMPAN & MUAT)
